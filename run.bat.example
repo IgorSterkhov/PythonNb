@@ -1,0 +1,14 @@
+@echo off
+REM Шаблон запуска Jupyter Lab на чистом Windows (без WSL).
+REM Скопируй в run.bat и поправь пути под себя:
+REM   copy run.bat.example run.bat
+REM   запускай двойным кликом или из cmd: run.bat
+
+REM Пути под твою машину:
+set "KEEPASS_DB_PATH=C:\Users\%USERNAME%\path\to\database.kdbx"
+set "CH_CA_CERT_PATH=C:\Users\%USERNAME%\path\to\ca.pem"
+
+REM Переходим в папку скрипта, активируем venv и стартуем Jupyter Lab.
+cd /d "%~dp0"
+call .venv\Scripts\activate.bat
+jupyter lab

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Шаблон запуска Jupyter Lab. Скопируй в run.sh и поправь пути под себя:
+#   cp run.sh.example run.sh
+#   chmod +x run.sh
+#   ./run.sh
+set -euo pipefail
+
+# Пути под твою машину:
+export KEEPASS_DB_PATH="/path/to/your/database.kdbx"
+export CH_CA_CERT_PATH="/path/to/ca.pem"
+
+# Переходим в папку скрипта, активируем venv и стартуем Jupyter Lab.
+cd "$(dirname "$0")"
+source .venv/bin/activate
+exec jupyter lab
