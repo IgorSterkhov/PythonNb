@@ -97,6 +97,10 @@
 - `examples_data_engineer.ipynb` — шаблонный ноутбук для дата-инженера: ввод `product_id`,
   конфиг источников (server + table + extra_where), обход нескольких ClickHouse,
   pandas-сводка и графики качества данных (rows по серверам, записи по дням, null по колонкам)
+- `examples_data_engineer_demo.ipynb` — демо-версия предыдущего: мок-данные на pandas
+  (seed=42) + заранее выполненные output-ячейки (таблицы + base64-PNG графиков).
+  Нужна для превью на GitHub без установки. Регенерируется через
+  `.venv/bin/jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=python3 examples_data_engineer_demo.ipynb`
 - `HOWTO.md` — инструкция по запуску в WSL2
 - `HOWTO_WIN.md` — инструкция по запуску в чистом Windows (без WSL)
 - `run.sh.example` / `run.bat.example` — шаблоны стартовых скриптов

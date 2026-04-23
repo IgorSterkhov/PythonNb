@@ -25,8 +25,9 @@
 PythonNb/
 ├── .venv/              — виртуальное окружение Python 3.12
 ├── ch_secrets.py                 — модуль чтения секретов из KeePassXC + фабрика клиентов
-├── example.ipynb                 — минимальный пример подключения
-├── examples_data_engineer.ipynb  — шаблон: product_id → выборка с нескольких серверов + графики
+├── example.ipynb                      — минимальный пример подключения
+├── examples_data_engineer.ipynb       — шаблон: product_id → выборка с нескольких серверов + графики
+├── examples_data_engineer_demo.ipynb  — демо того же шаблона с фейковыми данными и выполненными output'ами (для превью на GitHub)
 ├── run.sh.example                — шаблон запуска в WSL (скопировать в run.sh)
 ├── run.bat.example               — шаблон запуска в чистом Windows (скопировать в run.bat)
 ├── HOWTO.md                      — инструкция по запуску (WSL2)
@@ -66,6 +67,17 @@ PythonNb/
 
 Скрипты `run.sh` / `run.bat` создаются копированием из `*.example` и локально
 правятся под свои пути (в `.gitignore`, в репозиторий не попадают).
+
+## Посмотреть как это работает (без установки)
+
+- [`examples_data_engineer_demo.ipynb`](examples_data_engineer_demo.ipynb) — демо
+  с фейковыми данными и заранее выполненными ячейками. GitHub рендерит ноутбук
+  вместе с таблицами и графиками — открой файл в GitHub, чтобы увидеть результат
+  прямо в браузере, без клонирования и установки.
+- [`examples_data_engineer.ipynb`](examples_data_engineer.ipynb) — рабочий шаблон
+  для реальных запросов (тот же по структуре, но ходит в настоящий ClickHouse
+  через `ch_secrets`).
+- [`example.ipynb`](example.ipynb) — минимальный пример подключения.
 
 ## Использование в ноутбуке
 
